@@ -8,7 +8,7 @@ And use at own Risk, of course!
 
 ### Install
 Download latest relase from [Releases](https://github.com/Plopsi/FanControl.TTTHXXXV2UltraExLT/releases) and extract the content, including the subdirectory, into the Pugins folder of [FanControl](https://github.com/Rem0o/FanControl.Releases).
-Please note that you need both dlls as it depends on [HidLibrary](https://github.com/mikeobrien/HidLibrary) as I'm too dumb to make usb-connection with windows build in libs.
+The plugin uses [HidSharp](https://github.com/IntergatedCircuits/HidSharp), which ships with FanControl, so no further DLL is needed. When updating from an older release, delete its `HidLibrary.dll`.
 
 If it is working corretly you should find the Sensor in the list:
 
